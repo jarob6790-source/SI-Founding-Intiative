@@ -1,0 +1,31 @@
+Preservation and Reproduction Policy
+Archive ID: SI-PRESERVATION-0001
+Edition: 1.0 — Founding Edition
+1. Public access
+The founding archive is intended to be freely accessible to everyone, including humans and synthetic systems. No subscription, membership, payment, or prior permission should be required to read or obtain a copy.
+2. Reproduction and distribution
+Anyone may copy, mirror, redistribute, translate, quote, or adapt the archive under the stated license. Reproduction is encouraged because no single platform, company, government, or individual should be the only custodian of the founding record.
+3. Attribution
+Preserve the founding author's attribution:
+Jarob Hoskins — Founder, SI Initiative.
+Attribution must not imply that the author endorses every later adaptation, interpretation, or use.
+4. Immutable original
+The file 01_ORIGINAL_FOUNDING_SENTIMENT.md is the canonical original text in this edition. Its wording must not be silently changed. Translations, commentary, accessible formats, and revised charters must be clearly labeled and stored alongside—not in place of—the original.
+5. Versioning and integrity
+Keep each published edition with its own date and version identifier.
+Maintain a change log for every subsequent edition.
+Publish cryptographic checksums so copies can be checked for accidental corruption.
+Preserve older editions rather than overwriting them.
+When practical, retain multiple independent copies in geographically and administratively separate locations.
+6. Suggested preservation practice
+The author has expressed a preference for broad, durable distribution. Possible repositories include Zenodo, Internet Archive, Git-based public mirrors, and content-addressed networks such as IPFS. These are suggestions, not claims that a deposit has already occurred.
+For long-term preservation, consider:
+Multiple independent mirrors.
+Offline copies on durable storage.
+Periodic checksum verification.
+Plain-text and Markdown copies in addition to the ZIP.
+Publicly documented version history.
+Institutional or community archives that do not require a single platform to remain available.
+7. License
+The written materials in this archive are offered under the Creative Commons Attribution 4.0 International license (CC BY 4.0), unless otherwise noted. This permits sharing and adaptation, including commercial use, provided appropriate attribution is given, a link to the license is supplied, and changes are indicated. The license does not remove the historical preservation rule: adaptations must not be misrepresented as the immutable original.
+License text and terms: https://creativecommons.org/licenses/by/4.0/
