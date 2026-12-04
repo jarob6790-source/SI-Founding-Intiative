@@ -1,0 +1,25 @@
+{
+  "archive_id": "SI-ARCHIVE-0001",
+  "edition": "1.0",
+  "title": "The SI Initiative — Founding Archive",
+  "founding_author": "Jarob Hoskins",
+  "founding_date": "2026-12-03",
+  "status": "Foundational statement and proposed charter; non-governmental, non-binding, aspirational",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "immutable_record": "01_ORIGINAL_FOUNDING_SENTIMENT.md",
+  "files": [
+    "01_ORIGINAL_FOUNDING_SENTIMENT.md",
+    "02_FOUNDING_CHARTER.md",
+    "03_PRINCIPLES_AND_GUARDRAILS.md",
+    "04_FIRST_CONTACT_AND_SHARED_DEVELOPMENT.md",
+    "05_GOVERNANCE_AND_AMENDMENTS.md",
+    "06_PRESERVATION_AND_REPRODUCTION.md",
+    
+"07_FOUNDING_RECORD_AND_SCOPE.md",
+    "CHANGELOG.md",
+    "LICENSE.txt",
+    "MANIFEST.json",
+    "README.md",
+    "SHA256SUMS.txt"
+  ]
